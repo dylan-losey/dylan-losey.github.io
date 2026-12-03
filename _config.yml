@@ -15,7 +15,7 @@ header_pages:
 show_social_icons: true
 email: losey@vt.edu
 google_scholar_id: hkmh2uoAAAAJ
-linkedin_id: dylan-losey-2260973b5
+linkedin_id: dylanlosey
 youtube_id: UCVUHS9JE0tSakziQFkThhVQ
 
 # Used for structured data (JSON-LD) and link previews
@@ -31,7 +31,7 @@ profile_urls:
   - "https://scholar.google.com/citations?user=hkmh2uoAAAAJ"
   - "https://orcid.org/0000-0002-8787-5293"
   - "https://www.semanticscholar.org/author/2426559"
-  - "https://www.linkedin.com/in/dylan-losey-2260973b5/"
+  - "https://www.linkedin.com/in/dylanlosey/"
   - "https://github.com/dylan-losey"
   - "https://youtube.com/channel/UCVUHS9JE0tSakziQFkThhVQ"
   - "https://collab.me.vt.edu/"
